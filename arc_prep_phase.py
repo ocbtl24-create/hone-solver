@@ -8,7 +8,7 @@ import os
 import sys
 from pathlib import Path
 
-MODEL_ID   = os.getenv("VLLM_MODEL", "Qwen/Qwen2.5-7B-Instruct")
+MODEL_ID   = os.getenv("VLLM_MODEL", "deepseek-ai/DeepSeek-R1-Distill-Qwen-14B")
 CACHE_DIR  = Path(os.getenv("HF_HOME", "/app/models"))
 MIN_FILES  = 10
 
